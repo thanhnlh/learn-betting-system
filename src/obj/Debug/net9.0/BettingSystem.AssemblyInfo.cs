@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BettingSystem")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3b43868c85d29e4304f38a55b64908c37ed2f6f7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+79d68a19f899e54111d1d58407a6f3c8a913bae6")]
 [assembly: System.Reflection.AssemblyProductAttribute("BettingSystem")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BettingSystem")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
