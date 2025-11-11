@@ -1,0 +1,15 @@
+D:\projects\learn-betting-system\src\obj\Debug\net9.0\BettingSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects\learn-betting-system\src\obj\Debug\net9.0\BettingSystem.AssemblyInfoInputs.cache
+D:\projects\learn-betting-system\src\obj\Debug\net9.0\BettingSystem.AssemblyInfo.cs
+D:\projects\learn-betting-system\src\obj\Debug\net9.0\BettingSystem.csproj.CoreCompileInputs.cache
+D:\projects\learn-betting-system\src\obj\Debug\net9.0\BettingSystem.sourcelink.json
+D:\projects\learn-betting-system\src\bin\Debug\net9.0\BettingSystem.exe
+D:\projects\learn-betting-system\src\bin\Debug\net9.0\BettingSystem.deps.json
+D:\projects\learn-betting-system\src\bin\Debug\net9.0\BettingSystem.runtimeconfig.json
+D:\projects\learn-betting-system\src\bin\Debug\net9.0\BettingSystem.dll
+D:\projects\learn-betting-system\src\bin\Debug\net9.0\BettingSystem.pdb
+D:\projects\learn-betting-system\src\obj\Debug\net9.0\BettingSystem.dll
+D:\projects\learn-betting-system\src\obj\Debug\net9.0\refint\BettingSystem.dll
+D:\projects\learn-betting-system\src\obj\Debug\net9.0\BettingSystem.pdb
+D:\projects\learn-betting-system\src\obj\Debug\net9.0\BettingSystem.genruntimeconfig.cache
+D:\projects\learn-betting-system\src\obj\Debug\net9.0\ref\BettingSystem.dll
